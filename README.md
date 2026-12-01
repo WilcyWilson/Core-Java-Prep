@@ -1296,6 +1296,79 @@
     Outer.Inner.msg();
 </details>
 
+#### Can a static nested class contain its own public static void main method?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Yes.
+</details>
+
+#### What determines the visibility of a static nested class to other packages?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    The access modifier (e.g., public, private) used when declaring the nested class.
+</details>
+
+#### In the provided code, how does the non-static InnerInnerClass access the static string a from the outermost class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Nested classes (at any depth) can directly access static members of their enclosing outer classes.
+</details>
+
+#### What is the fundamental requirement to call a non-static method belonging to a static nested class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    You must first create an instance of that static nested class.
+</details>
+
+#### Can an outer class access the private members of its nested classes?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Yes.
+</details>
+
+#### Can a nested class access the private members of its enclosing class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Yes.
+</details>
+
+#### At what level of scope does Java control private member access for nested structures?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    The top-level class boundary.
+</details>
+
+#### How does the Java compiler enable access to private members between nested classes in the bytecode? Old way
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    By silently generating synthetic accessor methods (bridge methods).
+    Old Java way before Java 11
+</details>
+
 </details>
 
 # Java Concurrency in Practice

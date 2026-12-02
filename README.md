@@ -1369,6 +1369,96 @@
     Old Java way before Java 11
 </details>
 
+#### Before Java 16, what was the restriction on declaring static methods inside non-static inner classes?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    It was prohibited (except for static final constants).
+</details>
+
+#### Starting with which Java version can non-static inner classes declare static methods?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Java 16.
+</details>
+
+#### How should a static method of a non-static inner class be called to avoid "misleading" code?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Using the fully qualified class name (e.g., Outer.Inner.method()).
+</details>
+
+#### Why is calling a static method via an object instance (e.g., innerObj.staticMethod()) considered bad practice?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    It incorrectly suggests that the method depends on the instance state rather than the class type.
+</details>
+
+#### In the syntax s2.new InnerInnerClass(), what is the purpose of the s2 instance?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Non-static inner classes require an enclosing instance to be instantiated.
+</details>
+
+#### If you declare a static method in a non-static inner class in Java 11, what is the result?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    A compilation error (static members were only allowed in constant variable declarations).
+</details>
+
+#### What is the primary difference between a static member class and an inner class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    An inner class is non-static and holds an implicit reference to an enclosing instance.
+</details>
+
+#### What is the syntax for a non-static inner class to explicitly reference its enclosing outer object?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    OuterClass.this
+</details>
+
+#### How is a non-static inner class Inner instantiated from an outer instance named outerObj?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    outerObj.new Inner()
+</details>
+
+#### Why can retaining a non-static inner class instance cause a memory leak?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    It holds a hidden reference to the outer instance, preventing it from being garbage collected.
+</details>
+
 </details>
 
 # Java Concurrency in Practice

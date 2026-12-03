@@ -1459,6 +1459,108 @@
     It holds a hidden reference to the outer instance, preventing it from being garbage collected.
 </details>
 
+#### What is the implicit modifier for nested records, enums, and interfaces?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    They are automatically static.
+</details>
+
+#### What is the restriction for local variables accessed within a local inner class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    The variables must be effectively final (assigned only once).
+</details>
+
+#### Why can anonymous inner classes NOT have constructors?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    They have no name.
+</details>
+
+#### Which category of nested classes is considered safe to serialize?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Static member classes.
+    
+    Serialization converts an object's state into a byte stream. The danger with nested classes is that non-static inner classes secretly carry a reference to their enclosing (outer) instance. When you serialize the inner object, you might unintentionally serialize the entire outer object too — and when you deserialize, you may not be able to reconstruct that coupling properly.
+</details>
+
+
+#### Can a static member class access the private fields of its enclosing class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Yes.
+</details>
+
+#### What mechanism did Java 11 introduce to handle private access between nested classes at the VM level?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Nest mate access mechanism.
+</details>
+
+#### When should a nested class be made a top-level class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    When it serves a purpose in contexts outside of its enclosing class.
+</details>
+
+#### How can an anonymous inner class perform initialization logic since it lacks a constructor?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    By using object initialization blocks.
+</details>
+
+#### Does a static member class hold a reference to the outer class object that instantiated it?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    No.
+</details>
+
+#### What is a common use case for a static member class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    As a public helper class or to represent a component (e.g., Map.Entry).
+</details>
+
+#### Why are nested interfaces implicitly static?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Interfaces cannot contain instance data, making an association with an outer instance unnecessary.
+</details>
+
 </details>
 
 # Java Concurrency in Practice

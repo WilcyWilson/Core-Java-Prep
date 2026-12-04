@@ -1561,6 +1561,121 @@
     Interfaces cannot contain instance data, making an association with an outer instance unnecessary.
 </details>
 
+#### What is an anonymous inner class in Java?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    A class that has no name and is declared and instantiated in a single expression.
+</details>
+
+#### What is the syntax for implementing an interface Runnable using an anonymous inner class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    new Runnable() {
+    public void run() { ... }
+    };
+    
+  <img width="1690" height="782" alt="image" src="https://github.com/user-attachments/assets/7a7910a3-8e57-4e10-9659-8e0b0cc52490" />
+
+</details>
+
+#### Inside an anonymous inner class, what does the keyword this refer to?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    The instance of the anonymous class itself.
+</details>
+
+#### How do you access the instance of the enclosing class Outer from within an anonymous inner class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    By using the syntax Outer.this.
+  <img width="1582" height="1018" alt="image" src="https://github.com/user-attachments/assets/1e147507-fc69-4cc2-a0b5-669b279f6927" />
+
+</details>
+
+#### What is the compiler requirement for a local variable captured by an anonymous inner class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    The variable must be effectively final (assigned only once).
+</details>
+
+#### What filename pattern does the Java compiler use for the first anonymous inner class defined inside Demo.java?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Demo$1.class
+
+   <img width="1440" height="582" alt="image" src="https://github.com/user-attachments/assets/0ad6ad11-294c-463c-a7f4-54a40a0b6fd8" />
+  
+</details>
+
+#### Why can an anonymous inner class not have an explicit named constructor?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Because it has no name.
+</details>
+
+#### In an anonymous inner class, what serves as a substitute for a constructor to perform initialization?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    An instance initializer block.
+</details>
+
+#### What is an instance initializer in Java?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    A block of code inside curly braces { } declared directly within a class body (not in a method).
+</details>
+
+#### When does an instance initializer execute relative to the class constructor?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    It executes before the constructor body.
+</details>
+
+#### What is the exact execution sequence for field initializers, instance initializers, and constructors?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    1. Field initializers
+    2. Instance initializers
+    3. Constructor body
+  <img width="1602" height="1260" alt="image" src="https://github.com/user-attachments/assets/51d31ff3-fc1f-4700-b1ef-dd90332980f0" />
+  <img width="784" height="400" alt="image" src="https://github.com/user-attachments/assets/983ca2c8-4966-4dca-b9dd-3f37a8ca6bf1" />
+
+
+</details>
+
 </details>
 
 # Java Concurrency in Practice

@@ -1676,6 +1676,132 @@
 
 </details>
 
+#### How many times does an instance initializer run?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Every time a new instance of the class is created.
+</details>
+
+#### How do multiple instance initializers within the same class execute?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    In top-to-bottom order as they appear in the source code.
+</details>
+
+#### What is the primary difference between an instance initializer and a static initializer regarding execution frequency?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Static runs once when the class is loaded; Instance runs per object created.
+</details>
+
+#### Can a static initializer access instance fields of a class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    No, because static blocks run when the class is loaded, before any instance exists.
+</details>
+
+</details>
+
+## Java Interface
+<details>
+
+<summary>
+  <h2>Click to reveal.</h2>
+</summary>
+
+#### What is the core architectural purpose of a Java interface?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    To define a contract (what a class must do) without specifying implementation (how).
+</details>
+
+#### How does Java resolve the lack of multiple inheritance for classes?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    By allowing a single class to implement multiple interfaces.
+</details>
+
+#### In an interface, what are the implicit modifiers for a method signature like void start();?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    public abstract
+</details>
+
+#### Why must a class method that implements an interface method be explicitly declared public?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Because Java prohibits reducing the visibility of a method during overriding, and interface methods are implicitly public.
+</details>
+
+#### What are the implicit modifiers for all variables declared inside an interface?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    public static final (they are constants).
+</details>
+
+#### Why is it impossible to have instance variables in a Java interface?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Because interfaces cannot be instantiated and therefore cannot hold per-object state.
+</details>
+
+#### What was the primary historical reason for introducing default methods in Java 8?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    To allow adding new methods to interfaces (like stream() in Collection) without breaking existing implementing classes.
+</details>
+
+#### To what does a static method in a Java interface belong?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    The interface itself (it cannot be called via an instance of an implementing class).
+</details>
+
+#### What is the strict definition of a functional interface?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    An interface that contains exactly one abstract method.
+</details>
+
 </details>
 
 # Java Concurrency in Practice

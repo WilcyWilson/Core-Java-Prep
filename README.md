@@ -1802,6 +1802,15 @@
     An interface that contains exactly one abstract method.
 </details>
 
+#### What is the relationship between functional interfaces and lambda expressions?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    A lambda expression provides the implementation for the single abstract method of a functional interface.
+</details>
+
 </details>
 
 # Java Concurrency in Practice

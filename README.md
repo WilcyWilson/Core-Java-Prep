@@ -1811,6 +1811,15 @@
     A lambda expression provides the implementation for the single abstract method of a functional interface.
 </details>
 
+#### Which functional interface has the method signature boolean test(T t)?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Predicate<T>
+</details>
+
 </details>
 
 # Java Concurrency in Practice

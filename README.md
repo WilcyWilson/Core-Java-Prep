@@ -1820,6 +1820,15 @@
     Predicate<T>
 </details>
 
+#### Which functional interface has the method signature void accept(T t)?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Consumer<T>
+</details>
+
 </details>
 
 # Java Concurrency in Practice

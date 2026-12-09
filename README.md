@@ -1829,6 +1829,27 @@
     Consumer<T>
 </details>
 
+#### Which functional interface has the method signature R apply(T t)?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Function<T, R>
+</details>
+
+#### What keyword is used when one interface inherits from another interface?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    extends
+
+  <img width="1624" height="834" alt="image" src="https://github.com/user-attachments/assets/03cf1954-d1eb-41b6-b8e0-4e484de9cdaa" />
+
+</details>
+
 </details>
 
 # Java Concurrency in Practice

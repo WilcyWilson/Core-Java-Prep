@@ -1850,6 +1850,18 @@
 
 </details>
 
+#### What is the result of attempting to execute 'new List<String>();'?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    A compilation error (interfaces cannot be instantiated).
+    
+  <img width="1572" height="378" alt="image" src="https://github.com/user-attachments/assets/8bda6b67-dbd3-45b2-be14-ab9b97b0eaea" />
+
+</details>
+
 </details>
 
 # Java Concurrency in Practice

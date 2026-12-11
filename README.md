@@ -1862,6 +1862,16 @@
 
 </details>
 
+#### What is the fundamental difference between extends and implements in Java?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    extends creates an is-a relationship (inherits implementation), while implements creates a can-do relationship (fulfills a contract).
+
+</details>
+
 </details>
 
 # Java Concurrency in Practice

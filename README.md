@@ -1874,6 +1874,35 @@
 
 </details>
 
+## Java List
+<details>
+
+<summary>
+  <h2>Click to reveal.</h2>
+</summary>
+
+#### What is the fundamental definition of a List in Java?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    An ordered collection of elements.
+
+</details>
+
+#### Before Generics were introduced, what data type did a List internally use to store all elements?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Object.
+
+</details>
+
+</details>
+
 # Java Concurrency in Practice
 One of the challenges of developing concurrent programs in Java is the mismatch between the concurrency
 features offered by the platform and how developers need to think about concurrency in their programs.

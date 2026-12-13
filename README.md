@@ -1897,7 +1897,17 @@
     Click to reveal answer.
   </summary>
 
-    Object.
+   Object.
+
+</details>
+
+#### Why was it legally possible to add both a String and an Integer to the same List in pre-generics Java?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Because the list treated every element as an Object, the root parent class.
 
 </details>
 

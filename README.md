@@ -1911,6 +1911,16 @@
 
 </details>
 
+#### In pre-generics Java, what is required when retrieving an element from a List to assign it to a specific type like String?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    A manual cast (e.g., (String) names.get(0)).
+
+</details>
+
 </details>
 
 # Java Concurrency in Practice

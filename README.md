@@ -1921,6 +1921,16 @@
 
 </details>
 
+#### Why does the compiler throw an error if you try to assign list.get(0) directly to a String variable in pre-generics code?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    The compiler only knows the return type is Object, which is not implicitly convertible to String.
+
+</details>
+
 </details>
 
 # Java Concurrency in Practice

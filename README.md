@@ -1931,6 +1931,16 @@
 
 </details>
 
+#### What specific runtime exception is thrown if a List element is manually cast to the wrong type?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    ClassCastException.
+
+</details>
+
 </details>
 
 # Java Concurrency in Practice

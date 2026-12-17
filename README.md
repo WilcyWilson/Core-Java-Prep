@@ -1941,6 +1941,18 @@
 
 </details>
 
+
+#### What was the primary architectural problem that led to the invention of Generics in Java?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    ClassCastException.
+
+</details>
+
+
 </details>
 
 # Java Concurrency in Practice

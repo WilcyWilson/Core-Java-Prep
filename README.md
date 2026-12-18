@@ -1952,6 +1952,18 @@
 
 </details>
 
+#### At what stage of the development lifecycle does a ClassCastException occur when using raw lists?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    At runtime.
+  <img width="1726" height="592" alt="image" src="https://github.com/user-attachments/assets/62e90c11-9e7e-4b43-8849-62feef7affd0" />
+
+
+</details>
+
 
 </details>
 

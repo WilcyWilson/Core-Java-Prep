@@ -1964,6 +1964,17 @@
 
 </details>
 
+#### In Java, if a method reassigns a parameter (e.g., param = new Object()), is the change visible to the caller?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    No, because only the local copy of the reference is reassigned.
+
+
+</details>
+
 
 </details>
 

@@ -1975,6 +1975,17 @@
 
 </details>
 
+#### In Java, if a method mutates a passed object's state (e.g., sb.append("!")), is the change visible to the caller?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Yes, because the method and caller share the same reference to the object on the heap.
+
+
+</details>
+
 
 </details>
 

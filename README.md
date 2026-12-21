@@ -1986,6 +1986,17 @@
 
 </details>
 
+#### Why do String and Integer parameters appear to behave like primitives when "modified" inside a method?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    They are immutable; any change involves reassigning the local reference to a new object.
+
+
+</details>
+
 
 </details>
 

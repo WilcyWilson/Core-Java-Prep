@@ -1997,6 +1997,17 @@
 
 </details>
 
+#### If a method performs arr[0] = 5 on an int[] parameter, is the change visible to the caller?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Yes, because an array is an object and its elements are part of its mutable state.
+
+
+</details>
+
 
 </details>
 

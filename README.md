@@ -2008,6 +2008,17 @@
 
 </details>
 
+#### If a method performs arr = new int[]{1, 2} on an int[] parameter, is the change visible to the caller?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    No, because this is a reassignment of the local parameter reference.
+
+
+</details>
+
 
 </details>
 

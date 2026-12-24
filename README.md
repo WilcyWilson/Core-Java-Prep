@@ -2019,6 +2019,17 @@
 
 </details>
 
+#### When an object is passed to a method, what is stored in the stack frame for that method's parameter?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    A copy of the reference (memory address) pointing to the object on the heap.
+
+
+</details>
+
 
 </details>
 

@@ -2030,6 +2030,16 @@
 
 </details>
 
+#### In the JVM memory model, where is the StringBuilder object itself stored during a method call?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    On the heap.
+
+
+</details>
 
 </details>
 

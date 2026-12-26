@@ -2041,6 +2041,17 @@
 
 </details>
 
+#### What happens to the "arrow" (reference) in the caller's stack frame when a method reassigns its own local parameter?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Nothing; the caller's reference stays put and continues to point to the original object.
+
+
+</details>
+
 </details>
 
 # Java Concurrency in Practice

@@ -2052,6 +2052,17 @@
 
 </details>
 
+#### Why is the Java parameter passing mechanism strictly called pass-by-value, even for objects?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    Because the "value" being passed is the memory address (reference), which is copied into the method.
+
+
+</details>
+
 </details>
 
 # Java Concurrency in Practice

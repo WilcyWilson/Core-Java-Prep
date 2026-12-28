@@ -1,4 +1,4 @@
-## Everything about Boolean and boolean in Java
+<img width="1590" height="1356" alt="image" src="https://github.com/user-attachments/assets/3aa0d4ae-0ac3-4fd2-901b-8a524913f5b7" />## Everything about Boolean and boolean in Java
 <details>
 
 <summary>
@@ -2059,6 +2059,18 @@
   </summary>
 
     Because the "value" being passed is the memory address (reference), which is copied into the method.
+
+
+</details>
+
+#### What is the implicit modifier for an interface defined inside another class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    static
+  <img width="1590" height="1356" alt="image" src="https://github.com/user-attachments/assets/e83cf37f-1f04-4e62-ba1c-9e24ab711bf3" />
 
 
 </details>

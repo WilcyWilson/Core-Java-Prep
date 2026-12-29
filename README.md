@@ -2076,6 +2076,20 @@
 
 </details>
 
+#### What is the implicit modifier for an enum defined inside another class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    static
+    
+  <img width="1612" height="1282" alt="image" src="https://github.com/user-attachments/assets/d797a44a-fbb3-4768-bff3-dd05983a25be" />
+
+
+
+</details>
+
 </details>
 
 # Java Concurrency in Practice

@@ -2090,6 +2090,21 @@
 
 </details>
 
+#### What is the implicit modifier for a record defined inside another class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    static
+    
+  <img width="1664" height="1180" alt="image" src="https://github.com/user-attachments/assets/ab073bd3-1ccc-4d40-b7b2-2de74ffaf882" />
+
+
+
+
+</details>
+
 </details>
 
 # Java Concurrency in Practice

@@ -2105,6 +2105,21 @@
 
 </details>
 
+#### Can a nested enum access the instance fields of its enclosing outer class?
+<details>
+  <summary>
+    Click to reveal answer.
+  </summary>
+
+    No (because it is implicitly static).
+    
+  <img width="1664" height="1180" alt="image" src="https://github.com/user-attachments/assets/ab073bd3-1ccc-4d40-b7b2-2de74ffaf882" />
+
+
+
+
+</details>
+
 </details>
 
 # Java Concurrency in Practice
